@@ -1,0 +1,319 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Modo Claro (padrão) */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Modo Escuro */
+body.dark {
+    background-color: #333;
+    color: #f4f4f4;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 1rem;
+    z-index: 100;
+}
+
+body.dark header {
+    background-color: rgba(51, 51, 51, 0.9);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #007bff;
+}
+
+#theme-toggle {
+    position: absolute;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Seções */
+section {
+    min-height: 100vh;
+    padding: 5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#home {
+    background: linear-gradient(135deg, #007bff, #28a745);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#typing-effect {
+    font-size: 1.5rem;
+    height: 2rem;
+}
+
+/* Sobre Mim */
+#sobre p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Habilidades */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    max-width: 800px;
+    width: 100%;
+}
+
+.skill-card {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+body.dark .skill-card {
+    border-color: #555;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Projetos */
+.carousel {
+    display: flex;
+    align-items: center;
+    max-width: 800px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-container {
+    display: flex;
+    transition: transform 0.3s;
+    width: 400%; /* Para 4 cards */
+}
+
+.project-card {
+    flex: 0 0 25%; /* 25% para cada card */
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 0 0.5rem;
+}
+
+body.dark .project-card {
+    border-color: #555;
+}
+
+.carousel button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+/* Contato */
+form {
+    max-width: 400px;
+    width: 100%;
+}
+
+form label {
+    display: block;
+    margin-top: 1rem;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+body.dark form input, body.dark form textarea {
+    border-color: #555;
+    background-color: #444;
+    color: #f4f4f4;
+}
+
+form button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 300px;
+    text-align: center;
+}
+
+body.dark .modal-content {
+    background-color: #333;
+    color: #f4f4f4;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+.social-links a {
+    margin: 0 1rem;
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    .carousel-container {
+        width: 100%;
+    }
+    .project-card {
+        flex: 0 0 100%;
+    }
+}
+
+/* === BOTÃO FLUTUANTE DO GITHUB === */
+#github-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 28px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  animation: fab-float 3s ease-in-out infinite, fab-entrance 0.7s ease-out 1;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.3s;
+  overflow: hidden;
+}
+
+/* Ícone do GitHub */
+#github-fab img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+  transition: transform 0.25s ease, filter 0.3s;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: brightness(0); /* preto por padrão */
+}
+
+/* Quando tema escuro → ícone branco */
+body.dark #github-fab img {
+  filter: brightness(0) invert(1);
+}
+
+/* Hover */
+#github-fab:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+#github-fab:hover img {
+  transform: rotate(-10deg) scale(1.1);
+}
+
+/* Animações */
+@keyframes fab-float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+@keyframes fab-entrance {
+  0% { transform: translateY(80px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}

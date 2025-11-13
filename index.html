@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de José Augusto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="theme-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero">
+                <h1>José Augusto</h1>
+                <div id="typing-effect"></div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Sou José Augusto, um desenvolvedor apaixonado por tecnologia e inovação. Com experiência em desenvolvimento web e backend, busco criar soluções eficientes e impactantes. Adoro aprender novas tecnologias e colaborar em projetos desafiadores.</p>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="HTML">HTML</div>
+                <div class="skill-card" data-skill="CSS">CSS</div>
+                <div class="skill-card" data-skill="JavaScript">JavaScript</div>
+                <div class="skill-card" data-skill="C#">C#</div>
+                <div class="skill-card" data-skill="Python">Python</div>
+                <div class="skill-card" data-skill="Comunicação">Comunicação</div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <div class="carousel">
+                <button class="prev">&lt;</button>
+                <div class="carousel-container">
+                    <div class="project-card">
+                        <h3>Site de E-commerce</h3>
+                        <p>Desenvolvimento de um site responsivo para vendas online, usando HTML, CSS e JS.</p>
+                        <button onclick="window.open('https://github.com/joseaugusto/ecommerce', '_blank')">Ver no GitHub</button>
+                    </div>
+                    <div class="project-card">
+                        <h3>API em Python</h3>
+                        <p>API RESTful para gerenciamento de dados, construída com Flask e Python.</p>
+                        <button onclick="window.open('https://github.com/joseaugusto/api-python', '_blank')">Ver no GitHub</button>
+                    </div>
+                    <div class="project-card">
+                        <h3>Aplicativo Desktop em C#</h3>
+                        <p>Aplicativo para controle de estoque, desenvolvido em C# com Windows Forms.</p>
+                        <button onclick="window.open('https://github.com/joseaugusto/app-csharp', '_blank')">Ver no GitHub</button>
+                    </div>
+                    <div class="project-card">
+                        <h3>Portfólio Interativo</h3>
+                        <p>Este portfólio, criado com HTML, CSS e JS puro, focado em interatividade.</p>
+                        <button onclick="window.open('https://github.com/joseaugusto/portfolio', '_blank')">Ver no GitHub</button>
+                    </div>
+                </div>
+                <button class="next">&gt;</button>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <form id="contact-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="text" id="telefone" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+
+
+    <footer>
+        <p>© 2023 José Augusto. Todos os direitos reservados.</p>
+        <div class="social-links">
+            <a href="https://github.com/josegusto10" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/jose-augusto-faria-barcelos-55465b397?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">LinkedIn</a>
+            <a href="mailto:joseaugusto@email.com">E-mail</a>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p>Mensagem enviada com sucesso!</p>
+        </div>
+    </div>
+
+      <a id="github-fab" href="https://github.com/josegusto10" target="_blank" rel="noopener noreferrer">
+  <img src="github.png" alt="GitHub">
+</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
